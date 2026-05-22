@@ -1,0 +1,11 @@
+The top 10 routes account for the majority of flights, showing clear demand concentration.
+
+Average revenue per route is strong, but operational costs vary, impacting profit margins.
+
+A few routes are underperforming, with negative average profit, signaling potential inefficiency.
+
+Seat occupancy rates are generally high, with most routes operating above 80% capacity.
+
+Monthly profit trends highlight seasonal fluctuations, with certain months showing stronger profitability.
+
+Domestic routes tend to be more consistently profitable, while international ones show higher variability.
